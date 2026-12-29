@@ -1,0 +1,66 @@
+[
+    {
+        "id": "evt-001",
+        "home_team": "Cowboys",
+        "away_team": "Jaguars",
+        "league": "NFL",
+        "starts_at": "2027-01-09T18:00:00Z",
+        "odds": { "home": 11.11, "draw": 44.44, "away": 7.77 }
+    },
+    {
+        "id": "evt-002",
+        "home_team": "Chiefs",
+        "away_team": "49ers",
+        "league": "NFL",
+        "starts_at": "2027-01-14T21:30:00Z",
+        "odds": { "home": 23.45, "draw": 67.89, "away": 12.34 }
+    },
+    {
+        "id": "evt-003",
+        "home_team": "Ravens",
+        "away_team": "Browns",
+        "league": "NFL",
+        "starts_at": "2027-01-09T22:15:00Z",
+        "odds": { "home": 8.88, "draw": 99.99, "away": 33.33 }
+    },
+    {
+        "id": "evt-004",
+        "home_team": "Raiders",
+        "away_team": "Titans",
+        "league": "NFL",
+        "starts_at": "2027-01-22T19:45:00Z",
+        "odds": { "home": 15.15, "draw": 51.51, "away": 27.27 }
+    },
+    {
+        "id": "evt-005",
+        "home_team": "Jets",
+        "away_team": "Vikings",
+        "league": "NFL",
+        "starts_at": "2027-01-17T17:00:00Z",
+        "odds": { "home": 42.42, "draw": 88.08, "away": 9.09 }
+    },
+    {
+        "id": "evt-006",
+        "home_team": "Dolphins",
+        "away_team": "Bills",
+        "league": "NFL",
+        "starts_at": "2027-01-28T20:30:00Z",
+        "odds": { "home": 19.91, "draw": 73.37, "away": 36.63 }
+    },
+    {
+        "id": "evt-007",
+        "home_team": "Pens",
+        "away_team": "Stars",
+        "league": "NHL",
+        "starts_at": "2027-01-17T17:00:00Z",
+        "odds": { "home": 40.23, "draw": 15.2, "away": 9.09 }
+    },
+    {
+        "id": "evt-008",
+        "home_team": "Rangers",
+        "away_team": "Red Wings",
+        "league": "NHL",
+        "starts_at": "2027-01-28T20:30:00Z",
+        "odds": { "home": 19.91, "draw": 37.20, "away": 36.63 }
+    }
+]
