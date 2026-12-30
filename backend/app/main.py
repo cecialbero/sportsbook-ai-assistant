@@ -2,6 +2,8 @@ from fastapi import FastAPI, HTTPException
 from datetime import date
 from app.models import Event
 from app.data import EVENTS
+from app.models import BetSlip, SlipValidation
+from app.rules import validate_slip
 
 app = FastAPI(title="Kickoff API")
 
@@ -26,3 +28,7 @@ def get_event(event_id: str) -> Event:
             return event
     
     raise HTTPException(status_code=404, detail={"code": "EVENT_NOT_FOUND"})
+
+@app.post("/bet-slip/validate")
+def validate_bet_slip(slip: BetSlip) -> SlipValidation:
+    return validate_slip(slip)
